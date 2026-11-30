@@ -1,0 +1,10 @@
+.git
+.gitignore
+docs
+README.md
+.env
+node_modules
+__pycache__
+bin
+obj
+*.log
